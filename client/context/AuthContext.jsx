@@ -28,7 +28,6 @@ export const AuthProvider = ({children}) => {
             }
             
         } catch (error) {
-            // toast.error(error.message);
 
         }
     }
@@ -109,9 +108,9 @@ export const AuthProvider = ({children}) => {
     useEffect(()=> {
         if(token){
             axios.defaults.headers.common["token"] = token;
+            checkAuth();
         }
 
-        checkAuth();
     }, [])
 
     const value = {
