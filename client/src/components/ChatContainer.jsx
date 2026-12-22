@@ -67,8 +67,7 @@ const ChatContainer = () => {
           {selectedUser.fullName}
           {onlineUsers.includes(selectedUser._id) && <span className='w-2 h-2 rounded-full bg-green-500'></span>}
         </p>
-        <img onClick={() => setSelectedUser(null)} src={assets.arrow_icon} alt="" className='md:hidden max-w-7' />
-        <img src={assets.help_icon} alt="" className='max-md:hidden max-w-5' />
+        <img onClick={() => setSelectedUser(null)} src={assets.arrow_icon} alt="" className='max-w-4 cursor-pointer' />
       </div>
 
       {/* chat area */}
